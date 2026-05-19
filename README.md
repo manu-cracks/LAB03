@@ -80,24 +80,3 @@ Se han dividido en dos matrices independientes según las actividades del labora
 | **Total** | | **10 Casos** | **100% Cubierto** |
 
 ---
-
-## 📸 5. Capturas de Pantalla
-
-A continuación se adjuntan las evidencias visuales tomadas directamente de la plataforma real del sistema bajo análisis:
-
-### A. Formulario Vacío
-> *Estado inicial del módulo de login/registro sin interacciones de datos.*
-![Formulario Vacío](https://via.placeholder.com/800x400.png?text=Captura+1:+Formulario+Vacio+-+Bruno+Ferrini)
-
-### B. Caso Exitoso
-> *Demostración gráfica del ingreso correcto de los datos cumpliendo con las reglas de negocio establecidos.*
-![Caso Exitoso](https://via.placeholder.com/800x400.png?text=Captura+2:+Flujo+Exitoso+de+Datos)
-
-### C. Caso con Error
-> *Visualización de alertas de validación del sistema ante datos inválidos, caracteres especiales incorrectos o campos vacíos.*
-![Caso con Error](https://via.placeholder.com/800x400.png?text=Captura+3:+Mensajes+de+Error+y+Validaciones)
-
----
-<p align="center">
-  <b>Ingeniería de Sistemas - UNSCH 2026</b>
-</p>
